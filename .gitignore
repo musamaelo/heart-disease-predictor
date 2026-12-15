@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+
+# Data and models (remove a line if you do want it tracked)
+*.pkl
+*.h5
+
+# OS/editor
+.DS_Store
+.vscode/
