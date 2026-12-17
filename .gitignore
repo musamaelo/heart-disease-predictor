@@ -16,3 +16,11 @@ env/
 # OS/editor
 .DS_Store
 .vscode/
+
+# Temporary notebooks and editor files
+.virtual_documents/
+Untitled.ipynb
+src/Untitled.ipynb
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

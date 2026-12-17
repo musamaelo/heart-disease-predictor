@@ -1,22 +1,29 @@
+
 from pathlib import Path
 
-# project root directory
-PROJECT_PATH = Path()
+# Absolute path to config.py
+CONFIG_FILE = Path(__file__).resolve()
 
-PROJECT_ROOT = PROJECT_PATH.resolve().parent
+# Absolute path to src/
+SRC_DIR = CONFIG_FILE.parent
 
-# data directories
-RAW_DATA_DIR = PROJECT_ROOT/'data'/'raw'
-INTERIM_DATA_DIR = PROJECT_ROOT/'data'/'interim'
-PROCESSED_DATA_DIR = PROJECT_ROOT/'data'/'processed'
-DATA_FILE_PATH = RAW_DATA_DIR/'heart.csv'
+# Absolute path to project root
+PROJECT_ROOT = SRC_DIR.parent
 
-# model directory
-MODEL_DIR = PROJECT_ROOT/'models'
+# Project directories
+DATA_DIR = PROJECT_ROOT / "data"
+RAW_DATA_DIR = DATA_DIR / "raw"
+INTERIM_DATA_DIR = DATA_DIR / "interim"
+PROCESSED_DATA_DIR = DATA_DIR / "processed"
 
-# report directory
-REPORTS_DIR = PROJECT_ROOT/'reports'
+# Dataset
+DATA_FILE_PATH = RAW_DATA_DIR / "heart.csv"
 
+# Other directories
+MODEL_DIR = PROJECT_ROOT / "models"
+REPORTS_DIR = PROJECT_ROOT / "reports"
+
+# Model configuration
 TARGET_COLUMN = "HeartDisease"
 TEST_SIZE = 0.2
-RANDOM_STATE =42
+RANDOM_STATE = 42
